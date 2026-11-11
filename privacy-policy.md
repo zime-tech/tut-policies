@@ -2,32 +2,42 @@
 title: Privacy policy for Tut by tabngo
 ---
 
-Updated November 7, 2026
+Updated November 12, 2026
 
-tabngo operates Tut by tabngo, including the iOS app, its App Clip, and the order-tracking website. This policy explains how Tut handles information.
+tabngo operates Tut by tabngo, including its app, App Clip, order-tracking website, and café dashboard. This policy covers these services. Optional features depend on your app version and the participating café.
 
-## Order tracking
+## Information we use
 
-You can track an order without creating a customer account. When you open an order link, Tut retrieves the café name, order number, and pickup status. Tut stores the order link on your device so it can reopen the order. The café may enter an order reference. Tut records order events such as a ready signal and your pickup acknowledgment so the café and your device can show the current status.
+You can track an order without creating an account. Tut uses the café name, order reference, pickup number, status, and related activity to show progress and deliver alerts. Saved order links and your language preference are stored on your device.
 
-When your device connects to an order, Tut sends and stores a randomly generated app installation identifier and connection timestamps. For Apple notifications and Live Activities, Tut also stores the app or App Clip identifier, the push environment, and available Apple device and Live Activity tokens. Tut associates this information with the order to route updates and ready alerts. This information is used for app functionality. Tut does not use it for advertising or cross-app tracking.
+For notifications and Live Activities, we store an installation identifier, notification tokens, language, and connection information associated with the order. If you enable browser notifications, we also store the browser's notification subscription. Anyone with an active order link can view its tracking status.
 
-## Preferences and café branding
+## Optional café membership
 
-Tut stores your selected language on your device. When you enable Apple order notifications, the service can also store the selected language with the device registration so it can send the alert in that language. Participating cafés can supply their name, logo, and accent color for their order page.
+If you choose membership, we collect your name and phone number and verify your phone with a one-time code. Tut and tabngo share customer accounts, so an existing account can be used.
 
-## Café dashboard
+A café pass in Apple Wallet can recognize you on later orders at the relevant café or brand. Tut validates an eligible pass and links the order to your account. We do not access your payment-card details or use unrelated Wallet passes to identify you.
 
-Café staff use a separate business dashboard. Current tabngo-based dashboards use the café's existing tabngo staff account and branch permissions. Older hosted dashboards use ChatGPT sign-in. The applicable service uses the account identifier to associate staff with their café and limit access to their branches. Customer order tracking does not require either sign-in.
+We store account-linked visits and order activity, plus ratings or comments you submit. Authorized café staff can see customer information, visits, and feedback within their permitted branches. Removing a pass does not delete your account or necessarily sign you out.
 
-## Service providers and access
+## How information is used and shared
 
-Tut uses hosting and database providers to operate the service and Apple Push Notification service to deliver notifications and Live Activity updates. Café staff can see their own café’s order information, including whether a customer connected or acknowledged pickup. Anyone who has an active order link can view its tracking status. Share your link only with people you trust.
+We use this information to provide order tracking, alerts, account access, membership, feedback, support, and security. Tut does not use it for advertising or cross-app advertising tracking.
 
-## Retention and choices
+We use hosting and database providers, Apple services for Wallet and notifications, and Akedly for phone verification. Cloudflare may provide an anti-abuse check during verification. Browser notifications use the browser's push service. Providers process information needed to deliver these services.
 
-Standard order links expire after 12 hours. The service retains order records, status events, and device registrations in its database. Link expiration ends customer access through the link. It does not automatically erase those records.
+Café dashboard access is limited by business-account permissions. Legacy hosted dashboards use ChatGPT sign-in. Customer order tracking does not require a business sign-in.
 
-You can disable notifications or Live Activities in your Apple device settings. To ask about access to or deletion of information, email [moaz@zimetech.com](mailto:moaz@zimetech.com). Include the café name and order number if available. Keep the private order link out of your initial email.
+## Retention and your choices
 
-We update this page when the policy changes. For questions, contact [Tut support](support.html).
+We retain information as needed to provide the service, handle support and security, and meet applicable legal obligations. Standard order links expire after 12 hours; expiration does not automatically delete the underlying records.
+
+Where **Account & deletion** is available in Tut, you can verify your phone and submit a request without an active order. The request covers your shared Tut and tabngo account and its associated personal data. Requests are reviewed, with a completion target of 30 days. Progress and completion confirmation are available through your private request receipt. Outstanding orders or balances are reviewed, and records required by law may be retained.
+
+If your version does not have account management, or you want to exercise another privacy right, contact us using the email below. Removing the app or a Wallet pass does not by itself delete server records. You can manage notifications and Live Activities in your device settings.
+
+## Contact
+
+For privacy questions or requests, email [moaz@zimetech.com](mailto:moaz@zimetech.com). Do not include verification codes, private order links, or request receipts in your initial message.
+
+We update this page when our privacy practices change. See [Tut support](support.html) for help using the service.

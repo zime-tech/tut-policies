@@ -26,7 +26,15 @@ The Lock Screen and, on supported iPhones, Dynamic Island can show your order's 
 
 ## Website and Android
 
-The website offers a sound test and live status while the page is open. Press **Test sound** to play a preview and enable ready sounds for that page; use the separate mute button to stop them. Web audio uses your device's media volume and output. Keeping a web shortcut on your Home screen does not enable background order notifications. Use the iOS app or App Clip for supported background alerts.
+The website offers a sound test and live status while the page is open. Press **Test sound** to play a preview and enable ready sounds for that page; use the separate mute button to stop them. Web audio uses your device's media volume and output. Where **Enable notifications** is available, select it and allow the browser permission. Adding a Home Screen shortcut alone does not enable notifications. Browser support and device settings affect delivery.
+
+## Optional café pass
+
+Where membership is available, choose **Continue with phone**, verify your number, and save your café pass to Apple Wallet. Existing tabngo customers use the same account. Tut can recognize an eligible pass on later orders for that café or brand. If recognition is unavailable, verify your phone again. Tracking an order does not require a pass.
+
+## Account deletion
+
+Where **Account & deletion** is available, open it from the order list or tracking screen. Verify your phone, review the shared Tut and tabngo account scope, and confirm your request. An active order is not required. Requests are reviewed with a completion target of 30 days; reopen the screen to check progress and completion. Removing the app or a pass does not delete your account. If this option is unavailable in your version, contact support.
 
 ## Contact tabngo
 
