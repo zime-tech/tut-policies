@@ -32,6 +32,8 @@ Café dashboard access is limited by business-account permissions. Legacy hosted
 
 We retain information as needed to provide the service, handle support and security, and meet applicable legal obligations. Standard order links expire after 12 hours; expiration does not automatically delete the underlying records.
 
+Where available, choose **Stop recognizing me** in your Tut order to pause membership recognition for that brand on your device. You can keep tracking orders without signing in. Verifying your phone again reconnects membership. This does not remove your pass or delete past records.
+
 Where **Account & deletion** is available in Tut, you can verify your phone and submit a request without an active order. The request covers your shared Tut and tabngo account and its associated personal data. Requests are reviewed, with a completion target of 30 days. Progress and completion confirmation are available through your private request receipt. Outstanding orders or balances are reviewed, and records required by law may be retained.
 
 If your version does not have account management, or you want to exercise another privacy right, contact us using the email below. Removing the app or a Wallet pass does not by itself delete server records. You can manage notifications and Live Activities in your device settings.
