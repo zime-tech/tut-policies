@@ -2,7 +2,7 @@
 title: Privacy policy for Tut by tabngo
 ---
 
-Updated November 12, 2026
+Updated December 7, 2026
 
 tabngo operates Tut by tabngo, including its app, App Clip, order-tracking website, and café dashboard. This policy covers these services. Optional features depend on your app version and the participating café.
 
@@ -20,6 +20,14 @@ A café pass in Apple Wallet can recognize you on later orders at the relevant c
 
 We store account-linked visits and order activity, plus ratings or comments you submit. Authorized café staff can see customer information, visits, and feedback within their permitted branches. Removing a pass does not delete your account or necessarily sign you out.
 
+## Ratings and your guest profile
+
+After you collect an order, you can rate it with stars, short tags, and an optional comment. You can send a rating without your phone number. The café then sees it as unconfirmed.
+
+To confirm your ratings, you verify your phone number once with a one-time code. We then store your phone number, the name you enter and, if you choose, your birthday. A sign-in token stays on your device, so later ratings send without a new code. While you are signed in, we link the orders you collect to your profile, so the café can welcome you back.
+
+The café or brand you order from sees your name, your visits, and your ratings at its own branches. It does not see your phone number or your activity at other cafés. Your birthday is used for birthday offers and discounts at cafés you order from.
+
 ## How information is used and shared
 
 We use this information to provide order tracking, alerts, account access, membership, feedback, support, and security. Tut does not use it for advertising or cross-app advertising tracking.
@@ -33,6 +41,8 @@ Café dashboard access is limited by business-account permissions. Legacy hosted
 We retain information as needed to provide the service, handle support and security, and meet applicable legal obligations. Standard order links expire after 12 hours; expiration does not automatically delete the underlying records.
 
 Where available, choose **Stop recognizing me** in your Tut order to pause membership recognition for that brand on your device. You can keep tracking orders without signing in. Verifying your phone again reconnects membership. This does not remove your pass or delete past records.
+
+To delete your guest profile, tap the greeting in a Tut order, then choose **Delete my data**. This deletes your name, phone number, and birthday right away. Your past ratings stay, without your name or number.
 
 Where **Account & deletion** is available in Tut, you can verify your phone and submit a request without an active order. The request covers your shared Tut and tabngo account and its associated personal data. Requests are reviewed, with a completion target of 30 days. Progress and completion confirmation are available through your private request receipt. Outstanding orders or balances are reviewed, and records required by law may be retained.
 
